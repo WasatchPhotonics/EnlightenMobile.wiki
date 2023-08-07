@@ -21,3 +21,7 @@ This page is not a complete documentation of spinning up mobile development, see
 * On fail, the error message does not provide info about the type of failure
 
 Probably the most important aspect is the time to acquire-- since the user interface issues with the buttons are only present because we need buttons in the first place to delegate the non-realtime reads. This seems to be an issue of communication specification. The characteristic endpoint requires many messages to be sent for a single spectrum. So I can look into RPi-Communication for alternative endpoints-- or I can look for a unifying spec.
+
+## Schematic 
+
+![Android-Mobile-Schematic](https://github.com/WasatchPhotonics/EnlightenMobile/assets/124081765/e9dbfcda-e78b-4833-b9b0-f7accc645715)
